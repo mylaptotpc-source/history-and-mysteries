@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="اطلس اسرار؛ سفری به عجایب جهان، تمدن‌های باستانی و رازهای تاریخ.">
+<title>اطلس اسرار | سفر به دل تاریخ</title>
+<style>
+:root{--ink:#243330;--muted:#758079;--paper:#f5f2ea;--surface:#fffdf8;--line:#e7e0d4;--gold:#a77b35;--navy:#263936}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 10% 0%,#e9dfc9 0,transparent 34rem),var(--paper);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif}
+header{background:rgba(255,253,248,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(16px);padding:17px max(5%,calc((100% - 1180px)/2))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{font-size:27px;font-weight:800;letter-spacing:-1px;color:var(--navy)}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:400;letter-spacing:0;margin-top:5px}
+.language{background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:10px 13px;border-radius:12px;font:inherit;cursor:pointer}
+nav{display:flex;gap:25px;flex-wrap:wrap;margin-top:15px}nav a{color:#66716b;text-decoration:none;font-size:14px;font-weight:600}nav a:hover{color:var(--gold)}
+.hero{max-width:1180px;margin:34px auto 28px;padding:76px 28px;text-align:center;border-radius:24px;overflow:hidden;background:linear-gradient(110deg,rgba(26,42,38,.88),rgba(40,52,43,.66)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=85') center/cover;color:#fffaf0;box-shadow:0 18px 50px #26393620}
+.hero h1{font-size:clamp(34px,5vw,58px);margin:0 0 17px;letter-spacing:-1.5px}.hero p{font-size:17px;line-height:2;max-width:720px;margin:auto;color:#f1e9d8}
+main{max-width:1180px;margin:auto;padding:0 22px 60px}.section-title{font-size:25px;margin:42px 0 20px;letter-spacing:-.5px}.section-title:after{content:"";display:block;width:52px;height:3px;border-radius:5px;background:var(--gold);margin-top:12px}
+.search-wrap{display:flex;gap:10px;margin:0 0 20px}.search-wrap input{width:100%;padding:14px 17px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font:inherit;color:var(--ink);outline:none}.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #a77b3518}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 7px 24px #2639360a;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #26393615}.card img{width:100%;height:185px;object-fit:cover;display:block;filter:saturate(.82)}.card-content{padding:18px 19px 21px}.card h3{margin:0 0 9px;font-size:20px;color:var(--navy)}.card p{line-height:1.95;color:#69736c;margin:0;font-size:14px}
+.article{background:var(--surface);border:1px solid var(--line);border-right:4px solid var(--gold);border-radius:14px;padding:19px 22px;margin:14px 0;line-height:2;color:#59655e;box-shadow:0 5px 18px #26393608}.article h3{color:var(--navy);margin-top:0}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:13px}.era{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface);line-height:1.8;color:#59655e}.era strong{display:block;color:var(--gold);margin-bottom:7px}
+.fact{margin:28px 0;padding:27px;text-align:center;background:var(--navy);color:#f8f2e5;border-radius:18px;font-size:17px;line-height:2;box-shadow:0 12px 30px #2639361a}.fact button{display:block;margin:15px auto 0;background:#d6b36f;color:#26332f;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}.fact button:hover{background:#e5c987}
+footer{text-align:center;background:#202f2c;color:#e8e0d1;padding:27px 20px;line-height:1.9;font-size:13px}
+@media(max-width:650px){header{padding:14px 18px}.hero{margin:18px 12px;padding:48px 18px;border-radius:18px}.top{align-items:flex-start}nav{gap:16px}.section-title{font-size:22px}main{padding-inline:16px}.card img{height:170px}}
+
+.card img{cursor:zoom-in;transition:filter .2s,transform .25s}.card img:hover{filter:saturate(1.05) brightness(.94)}
+.card-content:after{content:"برای مطالعهٔ بیشتر، روی تصویر کلیک کنید";display:block;margin-top:12px;color:var(--gold);font-size:12px;font-weight:700}
+.modal{position:fixed;inset:0;z-index:1000;background:rgba(17,27,25,.72);display:none;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(7px)}
+.modal.open{display:flex}.modal-panel{width:min(760px,100%);max-height:min(88vh,900px);overflow:auto;background:var(--surface);border-radius:22px;box-shadow:0 25px 90px #0005;position:relative}
+.modal-head{height:220px;position:relative;background:var(--navy)}.modal-head img{width:100%;height:100%;object-fit:cover;opacity:.76}.modal-head:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#172824bb,transparent 70%)}
+.modal-title{position:absolute;z-index:1;bottom:20px;right:26px;left:26px;color:#fff;font-size:clamp(23px,4vw,32px);font-weight:800}
+.modal-close{position:absolute;z-index:3;top:13px;left:13px;width:42px;height:42px;border:1px solid #ffffff80;border-radius:50%;background:#172824bb;color:#fff;font-size:25px;cursor:pointer}
+.modal-body{padding:25px 30px 32px;line-height:2.15;color:#56635c;font-size:15px}.modal-body p{margin:0 0 16px}.modal-body h4{color:var(--navy);margin:18px 0 5px;font-size:17px}.modal-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.modal-meta span{background:#eee7d9;color:#75582b;border-radius:20px;padding:5px 11px;font-size:12px;font-weight:700}
+@media(max-width:600px){.modal{padding:8px}.modal-panel{max-height:94vh;border-radius:16px}.modal-head{height:175px}.modal-body{padding:19px;font-size:14px}.modal-title{right:18px;left:18px}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand" data-i="brand">اطلس اسرار<small data-i="tagline">دانشنامه‌ای برای جست‌وجوی شگفتی‌های جهان</small></div>
+  <label><span data-i="languageLabel">زبان سایت:</span>
+   <select class="language" id="language" aria-label="Select language">
+    <option value="fa">فارسی</option><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option>
+   </select>
+  </label>
+ </div>
+ <nav>
+  <a href="#wonders" data-i="navWonders">عجایب جهان</a><a href="#articles" data-i="navArticles">مقاله‌ها</a><a href="#timeline" data-i="navTimeline">خط زمان تاریخ</a><a href="#facts" data-i="navFacts">دانستنی‌ها</a>
+ </nav>
+</header>
+<section class="hero">
+ <h1 data-i="heroTitle">دروازه‌ای به رازهای تاریخ</h1>
+ <p data-i="heroText">از سازه‌های شگفت‌انگیز باستانی تا تمدن‌هایی که مسیر جهان را تغییر دادند؛ سفری در دل زمان آغاز می‌شود.</p>
+</section>
+<main>
+ <section id="wonders">
+  <h2 class="section-title" data-i="wondersTitle">عجایب و مکان‌های شگفت‌انگیز</h2>
+  <div class="search-wrap"><input id="placeSearch" type="search" placeholder="جست‌وجو در مکان‌ها..." aria-label="جست‌وجو در مکان‌ها"></div>
+  <div class="grid">
+   <article class="card"><img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns=%22http:%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20520%20320%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20stop-color=%22%23d8a85f%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23f0dfb8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width=%22520%22%20height=%22320%22%20fill=%22url(%23s)%22%2F%3E%3Ccircle%20cx=%22420%22%20cy=%2265%22%20r=%2232%22%20fill=%22%23f7e3a8%22%20opacity=%22.8%22%2F%3E%3Cpath%20d=%22M70%20300%20L230%2070%20L390%20300%20Z%22%20fill=%22%23d9b36f%22%20stroke=%22%2379552d%22%20stroke-width=%227%22%2F%3E%3Cpath%20d=%22M230%2070%20L390%20300%20L230%20300%20Z%22%20fill=%22%23b88749%22%2F%3E%3Cpath%20d=%22M250%20300%20L315%20220%20L380%20300%20Z%22%20fill=%22%23e2c48a%22%2F%3E%3Cpath%20d=%22M0%20300H520V320H0Z%22%20fill=%22%236b4828%22%2F%3E%3Cpath%20d=%22M20%2045q30-18%2060%200M75%2065q25-15%2050%200%22%20stroke=%22%23fff4d8%22%20stroke-width=%225%22%20opacity=%22.55%22%20fill=%22none%22%2F%3E%3C%2Fsvg%3E" alt="اهرام مصر"><div class="card-content"><h3 data-i="gizaTitle">اهرام جیزه</h3><p data-i="gizaText">یادگار باشکوه مصر باستان؛ سازه‌هایی عظیم که هنوز پرسش‌های بسیاری درباره ساخت آن‌ها مطرح است.</p></div></article>
+   <article class="card"><img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns=%22http:%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20520%20320%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20stop-color=%22%23d99a72%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23f0dfb8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width=%22520%22%20height=%22320%22%20fill=%22url(%23s)%22%2F%3E%3Ccircle%20cx=%22420%22%20cy=%2265%22%20r=%2232%22%20fill=%22%23f7e3a8%22%20opacity=%22.8%22%2F%3E%3Cpath%20d=%22M0%20300%20L0%2090%20Q80%20120%20130%2070%20L210%20130%20L300%2060%20L400%20110%20L460%2050%20L520%20120%20L520%20300Z%22%20fill=%22%23a95e43%22%2F%3E%3Cpath%20d=%22M165%20300V160Q165%2090%20260%2090Q355%2090%20355%20160V300Z%22%20fill=%22%23e2b17f%22%2F%3E%3Cpath%20d=%22M205%20300V180Q205%20130%20260%20130Q315%20130%20315%20180V300Z%22%20fill=%22%236a4437%22%2F%3E%3Cpath%20d=%22M185%20160L260%20115L335%20160%22%20fill=%22none%22%20stroke=%22%236a4437%22%20stroke-width=%229%22%2F%3E%3Cpath%20d=%22M0%20300H520V320H0Z%22%20fill=%22%23613c32%22%2F%3E%3Cpath%20d=%22M20%2045q30-18%2060%200M75%2065q25-15%2050%200%22%20stroke=%22%23fff4d8%22%20stroke-width=%225%22%20opacity=%22.55%22%20fill=%22none%22%2F%3E%3C%2Fsvg%3E" alt="پترا"><div class="card-content"><h3 data-i="petraTitle">شهر پترا</h3><p data-i="petraText">شهری تاریخی در دل صخره‌های سرخ‌رنگ اردن که به هنر سنگ‌تراشی و معماری خود مشهور است.</p></div></article>
+   <article class="card"><img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns=%22http:%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20520%20320%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20stop-color=%22%238ab4a0%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23f0dfb8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width=%22520%22%20height=%22320%22%20fill=%22url(%23s)%22%2F%3E%3Ccircle%20cx=%22420%22%20cy=%2265%22%20r=%2232%22%20fill=%22%23f7e3a8%22%20opacity=%22.8%22%2F%3E%3Cpath%20d=%22M0%20300L90%20100L160%20205L260%2045L370%20205L440%2085L520%20300Z%22%20fill=%22%23426e5b%22%2F%3E%3Cpath%20d=%22M70%20300L150%20205L220%20300Z%22%20fill=%22%23759b77%22%2F%3E%3Cpath%20d=%22M190%20300L300%20165L430%20300Z%22%20fill=%22%239ab28a%22%2F%3E%3Cpath%20d=%22M130%20270h270v30H130z%22%20fill=%22%23c6b27c%22%2F%3E%3Cpath%20d=%22M160%20235h210v30H160z%22%20fill=%22%23d7c58e%22%2F%3E%3Cpath%20d=%22M0%20300H520V320H0Z%22%20fill=%22%23315b4c%22%2F%3E%3Cpath%20d=%22M20%2045q30-18%2060%200M75%2065q25-15%2050%200%22%20stroke=%22%23fff4d8%22%20stroke-width=%225%22%20opacity=%22.55%22%20fill=%22none%22%2F%3E%3C%2Fsvg%3E" alt="ماچو پیچو"><div class="card-content"><h3 data-i="machuTitle">ماچو پیچو</h3><p data-i="machuText">شهر باستانی اینکاها در ارتفاعات آند؛ مکانی شگفت‌انگیز میان کوه‌ها و ابرها.</p></div></article>
+   <article class="card"><img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns=%22http:%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20520%20320%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20stop-color=%22%23a8c6cf%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23f0dfb8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width=%22520%22%20height=%22320%22%20fill=%22url(%23s)%22%2F%3E%3Ccircle%20cx=%22420%22%20cy=%2265%22%20r=%2232%22%20fill=%22%23f7e3a8%22%20opacity=%22.8%22%2F%3E%3Cpath%20d=%22M0%20300H520V250H0Z%22%20fill=%22%23718f87%22%2F%3E%3Cpath%20d=%22M115%20260V165Q260%2015%20405%20165V260Z%22%20fill=%22%23f2e7cf%22%20stroke=%22%23a78d68%22%20stroke-width=%225%22%2F%3E%3Cpath%20d=%22M180%20260V170Q260%2090%20340%20170V260Z%22%20fill=%22%23d9c8a9%22%2F%3E%3Cpath%20d=%22M245%20260V185Q260%20165%20275%20185V260Z%22%20fill=%22%2378919a%22%2F%3E%3Cpath%20d=%22M90%20165V95H115V165M405%20165V95H430V165%22%20fill=%22%23eadfc7%22%2F%3E%3Cpath%20d=%22M90%2095Q102%2055%20115%2095M405%2095Q417%2055%20430%2095%22%20fill=%22%23eadfc7%22%2F%3E%3Cpath%20d=%22M0%20300H520V320H0Z%22%20fill=%22%23496b7c%22%2F%3E%3Cpath%20d=%22M20%2045q30-18%2060%200M75%2065q25-15%2050%200%22%20stroke=%22%23fff4d8%22%20stroke-width=%225%22%20opacity=%22.55%22%20fill=%22none%22%2F%3E%3C%2Fsvg%3E" alt="تاج محل"><div class="card-content"><h3 data-i="tajTitle">تاج محل</h3><p data-i="tajText">آرامگاهی باشکوه در هند که به ظرافت معماری و سنگ‌کاری‌های چشم‌نواز شناخته می‌شود.</p></div></article>
+   <article class="card"><img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns=%22http:%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20520%20320%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20stop-color=%22%239bb6a0%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23f0dfb8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width=%22520%22%20height=%22320%22%20fill=%22url(%23s)%22%2F%3E%3Ccircle%20cx=%22420%22%20cy=%2265%22%20r=%2232%22%20fill=%22%23f7e3a8%22%20opacity=%22.8%22%2F%3E%3Cpath%20d=%22M0%20300L70%20170L145%20220L230%20115L320%20210L420%20130L520%20220V300Z%22%20fill=%22%2358775e%22%2F%3E%3Cpath%20d=%22M0%20230L100%20210L160%20225L230%20175L300%20195L380%20155L460%20185L520%20170%22%20fill=%22none%22%20stroke=%22%23d7c69b%22%20stroke-width=%2224%22%2F%3E%3Cpath%20d=%22M0%20218L100%20198L160%20213L230%20163L300%20183L380%20143L460%20173L520%20158%22%20fill=%22none%22%20stroke=%22%238d7048%22%20stroke-width=%225%22%2F%3E%3Cpath%20d=%22M0%20300H520V320H0Z%22%20fill=%22%234c644e%22%2F%3E%3Cpath%20d=%22M20%2045q30-18%2060%200M75%2065q25-15%2050%200%22%20stroke=%22%23fff4d8%22%20stroke-width=%225%22%20opacity=%22.55%22%20fill=%22none%22%2F%3E%3C%2Fsvg%3E" alt="دیوار بزرگ چین"><div class="card-content"><h3 data-i="wallTitle">دیوار بزرگ چین</h3><p data-i="wallText">مجموعه‌ای گسترده از استحکامات تاریخی که در دوره‌های گوناگون ساخته و گسترش یافت.</p></div></article>
+   <article class="card"><img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns=%22http:%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox=%220%200%20520%20320%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20stop-color=%22%23d6b77c%22%2F%3E%3Cstop%20offset=%221%22%20stop-color=%22%23f0dfb8%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width=%22520%22%20height=%22320%22%20fill=%22url(%23s)%22%2F%3E%3Ccircle%20cx=%22420%22%20cy=%2265%22%20r=%2232%22%20fill=%22%23f7e3a8%22%20opacity=%22.8%22%2F%3E%3Cpath%20d=%22M0%20300H520V240H0Z%22%20fill=%22%2367816a%22%2F%3E%3Cpath%20d=%22M100%20260V165L155%20100L210%20165V260Z%22%20fill=%22%23b79a65%22%2F%3E%3Cpath%20d=%22M205%20260V130L260%2055L315%20130V260Z%22%20fill=%22%23d0b27a%22%2F%3E%3Cpath%20d=%22M310%20260V165L365%20100L420%20165V260Z%22%20fill=%22%23b79a65%22%2F%3E%3Cpath%20d=%22M155%20100L155%2065L170%20100M260%2055L260%2020L275%2055M365%20100L365%2065L380%20100%22%20stroke=%22%235d4931%22%20stroke-width=%228%22%20fill=%22none%22%2F%3E%3Cpath%20d=%22M0%20300H520V320H0Z%22%20fill=%22%2358442c%22%2F%3E%3Cpath%20d=%22M20%2045q30-18%2060%200M75%2065q25-15%2050%200%22%20stroke=%22%23fff4d8%22%20stroke-width=%225%22%20opacity=%22.55%22%20fill=%22none%22%2F%3E%3C%2Fsvg%3E" alt="آنگکور وات"><div class="card-content"><h3 data-i="angkorTitle">آنگکور وات</h3><p data-i="angkorText">مجموعه معابد تاریخی کامبوج؛ نمونه‌ای برجسته از هنر و معماری خمر.</p></div></article>
+  </div>
+ </section>
+ <section id="articles">
+  <h2 class="section-title" data-i="articlesTitle">روایت‌هایی از گذشته</h2>
+  <div class="article"><h3 data-i="mesoTitle">میان‌رودان؛ گهواره شهرنشینی</h3><p data-i="mesoText">در سرزمین میان دو رود دجله و فرات، شهرها، نظام‌های نوشتاری و شکل‌های تازه‌ای از سازمان اجتماعی پدید آمدند. این منطقه یکی از کانون‌های مهم شکل‌گیری تمدن‌های نخستین بود.</p></div>
+  <div class="article"><h3 data-i="egyptTitle">مصر باستان و نیل</h3><p data-i="egyptText">رود نیل نقش مهمی در کشاورزی، تجارت و زندگی روزمره مصریان داشت. حکومت، هنر و آیین‌های مصر باستان طی هزاران سال دگرگون شدند و آثار ماندگاری بر جای گذاشتند.</p></div>
+  <div class="article"><h3 data-i="stoneTitle">استون‌هنج؛ بنای سنگی رازآلود</h3><p data-i="stoneText">استون‌هنج در انگلستان مجموعه‌ای از سنگ‌های بزرگ و پیشاتاریخی است. پژوهش‌ها درباره زمان ساخت و کاربردهای احتمالی آن همچنان ادامه دارد.</p></div>
+ </section>
+ <section id="timeline">
+  <h2 class="section-title" data-i="timelineTitle">نگاهی کوتاه به خط زمان</h2>
+  <div class="timeline">
+   <div class="era"><strong data-i="era1Date">حدود ۳۵۰۰ پیش از میلاد</strong><span data-i="era1">گسترش شهرها و نوشتار در میان‌رودان</span></div>
+   <div class="era"><strong data-i="era2Date">حدود ۲۶۰۰ پیش از میلاد</strong><span data-i="era2">ساخت اهرام بزرگ جیزه</span></div>
+   <div class="era"><strong data-i="era3Date">حدود ۲۵۰ میلادی</strong><span data-i="era3">شکوفایی شهر مایاها در آمریکای مرکزی</span></div>
+   <div class="era"><strong data-i="era4Date">قرن دوازدهم میلادی</strong><span data-i="era4">گسترش مجموعه معابد آنگکور</span></div>
+  </div>
+ </section>
+ <section id="facts">
+  <h2 class="section-title" data-i="factsTitle">دانستنی‌های تاریخی</h2>
+  <div class="fact"><div id="factText">کتابخانه اسکندریه در جهان باستان یکی از مشهورترین مراکز دانش و پژوهش بود.</div><button id="factButton" data-i="factButton">یک دانستنی دیگر</button></div>
+ </section>
+</main>
+
+<div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-panel">
+  <div class="modal-head">
+   <img id="modalImage" alt="">
+   <button class="modal-close" id="modalClose" aria-label="بستن">×</button>
+   <div class="modal-title" id="modalTitle"></div>
+  </div>
+  <div class="modal-body" id="modalBody"></div>
+ </div>
+</div>
+
+<footer><span data-i="footer">اطلس اسرار — پنجره‌ای به گذشته، برای کنجکاوان امروز.</span></footer>
+<script>
+const translations = {
+fa:{
+brand:"اطلس اسرار",tagline:"دانشنامه‌ای برای جست‌وجوی شگفتی‌های جهان",languageLabel:"زبان سایت:",navWonders:"عجایب جهان",navArticles:"مقاله‌ها",navTimeline:"خط زمان تاریخ",navFacts:"دانستنی‌ها",
+heroTitle:"دروازه‌ای به رازهای تاریخ",heroText:"از سازه‌های شگفت‌انگیز باستانی تا تمدن‌هایی که مسیر جهان را تغییر دادند؛ سفری در دل زمان آغاز می‌شود.",
+wondersTitle:"عجایب و مکان‌های شگفت‌انگیز",gizaTitle:"اهرام جیزه",gizaText:"یادگار باشکوه مصر باستان؛ سازه‌هایی عظیم که هنوز پرسش‌های بسیاری درباره ساخت آن‌ها مطرح است.",petraTitle:"شهر پترا",petraText:"شهری تاریخی در دل صخره‌های سرخ‌رنگ اردن که به هنر سنگ‌تراشی و معماری خود مشهور است.",machuTitle:"ماچو پیچو",machuText:"شهر باستانی اینکاها در ارتفاعات آند؛ مکانی شگفت‌انگیز میان کوه‌ها و ابرها.",tajTitle:"تاج محل",tajText:"آرامگاهی باشکوه در هند که به ظرافت معماری و سنگ‌کاری‌های چشم‌نواز شناخته می‌شود.",wallTitle:"دیوار بزرگ چین",wallText:"مجموعه‌ای گسترده از استحکامات تاریخی که در دوره‌های گوناگون ساخته و گسترش یافت.",angkorTitle:"آنگکور وات",angkorText:"مجموعه معابد تاریخی کامبوج؛ نمونه‌ای برجسته از هنر و معماری خمر.",
+articlesTitle:"روایت‌هایی از گذشته",mesoTitle:"میان‌رودان؛ گهواره شهرنشینی",mesoText:"در سرزمین میان دو رود دجله و فرات، شهرها، نظام‌های نوشتاری و شکل‌های تازه‌ای از سازمان اجتماعی پدید آمدند. این منطقه یکی از کانون‌های مهم شکل‌گیری تمدن‌های نخستین بود.",egyptTitle:"مصر باستان و نیل",egyptText:"رود نیل نقش مهمی در کشاورزی، تجارت و زندگی روزمره مصریان داشت. حکومت، هنر و آیین‌های مصر باستان طی هزاران سال دگرگون شدند و آثار ماندگاری بر جای گذاشتند.",stoneTitle:"استون‌هنج؛ بنای سنگی رازآلود",stoneText:"استون‌هنج در انگلستان مجموعه‌ای از سنگ‌های بزرگ و پیشاتاریخی است. پژوهش‌ها درباره زمان ساخت و کاربردهای احتمالی آن همچنان ادامه دارد.",
+timelineTitle:"نگاهی کوتاه به خط زمان",era1Date:"حدود ۳۵۰۰ پیش از میلاد",era1:"گسترش شهرها و نوشتار در میان‌رودان",era2Date:"حدود ۲۶۰۰ پیش از میلاد",era2:"ساخت اهرام بزرگ جیزه",era3Date:"حدود ۲۵۰ میلادی",era3:"شکوفایی شهر مایاها در آمریکای مرکزی",era4Date:"قرن دوازدهم میلادی",era4:"گسترش مجموعه معابد آنگکور",factsTitle:"دانستنی‌های تاریخی",factButton:"یک دانستنی دیگر",footer:"اطلس اسرار — پنجره‌ای به گذشته، برای کنجکاوان امروز."
+},
+en:{
+brand:"Atlas of Secrets",tagline:"An encyclopedia for exploring the wonders of the world",languageLabel:"Website language:",navWonders:"World Wonders",navArticles:"Articles",navTimeline:"Historical Timeline",navFacts:"Did You Know?",
+heroTitle:"A Gateway to the Secrets of History",heroText:"From astonishing ancient monuments to civilizations that shaped the world, a journey through time begins here.",
+wondersTitle:"Wonders and Remarkable Places",gizaTitle:"Pyramids of Giza",gizaText:"Magnificent monuments of ancient Egypt. These immense structures still raise many questions about how they were built.",petraTitle:"The City of Petra",petraText:"A historic city carved into the rose-red rocks of Jordan, renowned for its architecture and stone craftsmanship.",machuTitle:"Machu Picchu",machuText:"An ancient Inca city high in the Andes, set among spectacular mountains and clouds.",tajTitle:"Taj Mahal",tajText:"A magnificent mausoleum in India, celebrated for its refined architecture and intricate stonework.",wallTitle:"Great Wall of China",wallText:"An extensive system of historic fortifications built and expanded over many different periods.",angkorTitle:"Angkor Wat",angkorText:"A historic temple complex in Cambodia and a remarkable example of Khmer art and architecture.",
+articlesTitle:"Stories from the Past",mesoTitle:"Mesopotamia: Cradle of Urban Life",mesoText:"In the land between the Tigris and Euphrates, cities, writing systems, and new forms of social organization emerged. This region was one of the key centers in the rise of early civilizations.",egyptTitle:"Ancient Egypt and the Nile",egyptText:"The Nile played a major role in Egyptian agriculture, trade, and daily life. Ancient Egyptian government, art, and religious practices changed over thousands of years, leaving a lasting legacy.",stoneTitle:"Stonehenge: The Mysterious Stone Monument",stoneText:"Stonehenge in England is a prehistoric arrangement of massive stones. Research into its construction and possible purposes is still ongoing.",
+timelineTitle:"A Brief Historical Timeline",era1Date:"Around 3500 BCE",era1:"The growth of cities and writing in Mesopotamia",era2Date:"Around 2600 BCE",era2:"Construction of the Great Pyramids of Giza",era3Date:"Around 250 CE",era3:"The flourishing of Maya cities in Central America",era4Date:"12th century CE",era4:"Expansion of the Angkor temple complex",factsTitle:"Historical Facts",factButton:"Another fact",footer:"Atlas of Secrets — A window into the past for curious minds today."
+},
+de:{
+brand:"Atlas der Geheimnisse",tagline:"Ein Lexikon zur Entdeckung der Wunder der Welt",languageLabel:"Seitensprache:",navWonders:"Weltwunder",navArticles:"Artikel",navTimeline:"Zeitleiste",navFacts:"Schon gewusst?",
+heroTitle:"Ein Tor zu den Geheimnissen der Geschichte",heroText:"Von beeindruckenden Bauwerken der Antike bis zu Zivilisationen, die die Welt prägten: Hier beginnt eine Reise durch die Zeit.",
+wondersTitle:"Wunder und faszinierende Orte",gizaTitle:"Pyramiden von Gizeh",gizaText:"Beeindruckende Zeugnisse des alten Ägypten. Diese gewaltigen Bauwerke werfen bis heute viele Fragen zu ihrer Errichtung auf.",petraTitle:"Die Stadt Petra",petraText:"Eine historische Stadt in den rosaroten Felsen Jordaniens, berühmt für ihre Architektur und Steinmetzkunst.",machuTitle:"Machu Picchu",machuText:"Eine alte Inkastadt hoch in den Anden, umgeben von eindrucksvollen Bergen und Wolken.",tajTitle:"Taj Mahal",tajText:"Ein prächtiges Mausoleum in Indien, bekannt für seine elegante Architektur und kunstvollen Steinverzierungen.",wallTitle:"Chinesische Mauer",wallText:"Ein weitläufiges System historischer Befestigungsanlagen, das über viele Epochen hinweg errichtet und erweitert wurde.",angkorTitle:"Angkor Wat",angkorText:"Eine historische Tempelanlage in Kambodscha und ein herausragendes Beispiel der Khmer-Kunst und -Architektur.",
+articlesTitle:"Geschichten aus der Vergangenheit",mesoTitle:"Mesopotamien: Wiege des Stadtlebens",mesoText:"Im Land zwischen Euphrat und Tigris entstanden Städte, Schriftsysteme und neue Formen gesellschaftlicher Organisation. Die Region war eines der wichtigen Zentren früher Zivilisationen.",egyptTitle:"Das alte Ägypten und der Nil",egyptText:"Der Nil spielte eine zentrale Rolle für Landwirtschaft, Handel und Alltag. Herrschaft, Kunst und religiöse Praktiken veränderten sich über Jahrtausende und hinterließen ein bedeutendes Erbe.",stoneTitle:"Stonehenge: Das rätselhafte Steindenkmal",stoneText:"Stonehenge in England ist eine prähistorische Anlage aus großen Steinen. Die Forschung zu seiner Entstehung und möglichen Nutzung dauert an.",
+timelineTitle:"Ein kurzer Blick auf die Geschichte",era1Date:"Um 3500 v. Chr.",era1:"Städtewachstum und Schrift in Mesopotamien",era2Date:"Um 2600 v. Chr.",era2:"Bau der großen Pyramiden von Gizeh",era3Date:"Um 250 n. Chr.",era3:"Blütezeit der Maya-Städte in Mittelamerika",era4Date:"12. Jahrhundert n. Chr.",era4:"Erweiterung der Tempelanlage von Angkor",factsTitle:"Historische Fakten",factButton:"Noch ein Fakt",footer:"Atlas der Geheimnisse — Ein Fenster in die Vergangenheit für Neugierige von heute."
+},
+ar:{
+brand:"أطلس الأسرار",tagline:"موسوعة لاستكشاف عجائب العالم",languageLabel:"لغة الموقع:",navWonders:"عجائب العالم",navArticles:"المقالات",navTimeline:"الخط الزمني",navFacts:"هل تعلم؟",
+heroTitle:"بوابة إلى أسرار التاريخ",heroText:"من المعالم القديمة المدهشة إلى الحضارات التي غيّرت العالم؛ تبدأ هنا رحلة عبر الزمن.",
+wondersTitle:"عجائب وأماكن مدهشة",gizaTitle:"أهرامات الجيزة",gizaText:"آثار عظيمة من مصر القديمة. وما زالت هذه المنشآت الضخمة تثير أسئلة كثيرة حول كيفية بنائها.",petraTitle:"مدينة البتراء",petraText:"مدينة تاريخية منحوتة في صخور الأردن الوردية، تشتهر بعمارتها وفنون نحت الحجر.",machuTitle:"ماتشو بيتشو",machuText:"مدينة قديمة لحضارة الإنكا في أعالي جبال الأنديز، وسط الجبال والغيوم.",tajTitle:"تاج محل",tajText:"ضريح مهيب في الهند، يشتهر بجمال عمارته ودقة الزخارف الحجرية.",wallTitle:"سور الصين العظيم",wallText:"مجموعة واسعة من التحصينات التاريخية التي بُنيت ووُسّعت خلال عصور مختلفة.",angkorTitle:"أنغكور وات",angkorText:"مجمع معابد تاريخي في كمبوديا، ويُعد مثالاً بارزاً لفن العمارة الخميرية.",
+articlesTitle:"حكايات من الماضي",mesoTitle:"بلاد الرافدين: مهد الحياة الحضرية",mesoText:"في الأرض الواقعة بين نهري دجلة والفرات، ظهرت المدن وأنظمة الكتابة وأشكال جديدة من التنظيم الاجتماعي. وكانت المنطقة مركزاً مهماً لنشوء الحضارات الأولى.",egyptTitle:"مصر القديمة ونهر النيل",egyptText:"أدّى نهر النيل دوراً أساسياً في الزراعة والتجارة والحياة اليومية للمصريين. وتطورت أنظمة الحكم والفنون والمعتقدات في مصر القديمة على مدى آلاف السنين، وتركت إرثاً باقياً.",stoneTitle:"ستونهنج: النصب الحجري الغامض",stoneText:"ستونهنج في إنجلترا مجموعة من الأحجار الضخمة التي تعود إلى عصور ما قبل التاريخ. وما زالت الأبحاث مستمرة حول تاريخ بنائها واستخداماتها المحتملة.",
+timelineTitle:"لمحة موجزة عن الخط الزمني",era1Date:"نحو 3500 قبل الميلاد",era1:"ازدهار المدن والكتابة في بلاد الرافدين",era2Date:"نحو 2600 قبل الميلاد",era2:"بناء أهرامات الجيزة الكبرى",era3Date:"نحو 250 ميلادية",era3:"ازدهار مدن المايا في أمريكا الوسطى",era4Date:"القرن الثاني عشر الميلادي",era4:"توسع مجمع معابد أنغكور",factsTitle:"معلومات تاريخية",factButton:"معلومة أخرى",footer:"أطلس الأسرار — نافذة على الماضي لعقول فضولية في الحاضر."
+}
+};
+const facts={
+fa:["کتابخانه اسکندریه در جهان باستان یکی از مشهورترین مراکز دانش و پژوهش بود.","شهر پترا در مسیرهای تجاری مهم باستانی قرار داشت.","بخش‌هایی از دیوار بزرگ چین در دوره‌های تاریخی متفاوت ساخته شدند."],
+en:["The Library of Alexandria was one of the most famous centers of learning in the ancient world.","Petra stood along important ancient trade routes.","Different sections of the Great Wall of China were built in different historical periods."],
+de:["Die Bibliothek von Alexandria war eines der berühmtesten Wissenszentren der Antike.","Petra lag an wichtigen Handelswegen der Antike.","Verschiedene Abschnitte der Chinesischen Mauer entstanden in unterschiedlichen Epochen."],
+ar:["كانت مكتبة الإسكندرية من أشهر مراكز العلم والمعرفة في العالم القديم.","كانت البتراء تقع على طرق تجارية مهمة في العصور القديمة.","بُنيت أجزاء مختلفة من سور الصين العظيم في عصور تاريخية متعددة."]
+};
+let factIndex=0;
+function setLanguage(lang){
+ const t=translations[lang]||translations.fa;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"||lang==="fa"?"rtl":"ltr";
+ document.querySelectorAll("[data-i]").forEach(el=>{const key=el.getAttribute("data-i");if(t[key]){if(el.classList.contains("brand")){el.childNodes[0].nodeValue=t[key];}else{el.textContent=t[key];}}});
+ document.getElementById("factText").textContent=facts[lang][factIndex%facts[lang].length];
+ document.getElementById("language").value=lang;
+}
+document.getElementById("language").addEventListener("change",e=>{factIndex=0;setLanguage(e.target.value)});
+document.getElementById("factButton").addEventListener("click",()=>{factIndex++;const lang=document.getElementById("language").value;document.getElementById("factText").textContent=facts[lang][factIndex%facts[lang].length]});
+
+
+const placeDetails = {
+ fa: [
+  {meta:["مصر","دوران پادشاهی کهن","میراث جهانی یونسکو"],sections:[
+   ["پیشینه و زمان ساخت","مجموعه اهرام جیزه در کرانه غربی رود نیل و در نزدیکی قاهره امروزی قرار دارد. سه هرم اصلی به فرمانروایان دودمان چهارم مصر، یعنی خوفو، خفرع و منکورع، نسبت داده می‌شوند. هرم بزرگ خوفو حدود ۲۶ قرن پیش از میلاد ساخته شد و برای هزاران سال بلندترین سازه دست‌ساخت بشر بود."],
+   ["کارکرد و باورهای مصریان","اهرام آرامگاه‌های سلطنتی بودند و با باور مصریان باستان به زندگی پس از مرگ پیوند داشتند. مجموعه آرامگاهی فقط به هرم محدود نمی‌شد؛ معابد، راه‌های تشریفاتی و گورستان‌های وابسته نیز بخشی از چشم‌انداز مذهبی و سیاسی آن بودند."],
+   ["مهندسی و اهمیت تاریخی","ساخت چنین بناهایی به سازمان‌دهی نیروی کار، برنامه‌ریزی دقیق، شناخت هندسه و جابه‌جایی سنگ‌های بزرگ نیاز داشت. پژوهش‌های باستان‌شناسی نشان می‌دهد کارگران متخصص و گروه‌های سازمان‌یافته در این پروژه‌ها نقش داشتند؛ با این حال، جزئیات دقیق همه مراحل ساخت همچنان موضوع بررسی است."],
+   ["امروز چه چیزی می‌بینیم؟","اهرام، ابوالهول بزرگ و بقایای مجموعه‌های آیینی، تصویری از قدرت حکومت، مهارت مهندسان و جهان‌بینی مصر باستان ارائه می‌کنند. این محوطه در فهرست میراث جهانی یونسکو ثبت شده و از شناخته‌شده‌ترین محوطه‌های باستانی جهان است."]
+  ]},
+  {meta:["اردن","دوران نبطی‌ها","شهر سنگ‌تراشیده"],sections:[
+   ["شهری در دل سنگ","پترا در جنوب اردن، میان دره‌ها و صخره‌های ماسه‌سنگی قرار دارد. بخش بزرگی از شهرت آن به نماهای معماری‌ای بازمی‌گردد که مستقیماً در صخره تراشیده شده‌اند؛ مشهورترین نمونه، بنایی است که امروزه «خزانه» نامیده می‌شود."],
+   ["نبطی‌ها و راه‌های بازرگانی","پترا مرکز مهم پادشاهی نبطی‌ها بود؛ مردمانی که در شبکه تجارت میان شبه‌جزیره عربستان، شام، مصر و مدیترانه نقش داشتند. موقعیت جغرافیایی شهر به آن امکان می‌داد از رفت‌وآمد کالاهایی مانند کندر و ادویه بهره ببرد."],
+   ["آب در سرزمین خشک","یکی از دستاوردهای چشمگیر نبطی‌ها مدیریت آب بود. آنان با ساخت کانال‌ها، آب‌انبارها و سامانه‌های هدایت آب باران، امکان زندگی و فعالیت شهری را در محیطی کم‌آب فراهم کردند."],
+   ["افول و میراث","با تغییر مسیرهای تجاری و دگرگونی‌های سیاسی، اهمیت پترا به‌تدریج کاهش یافت. این شهر امروزه نمونه‌ای برجسته از سازگاری انسان با محیط طبیعی و تلفیق معماری، تجارت و مهندسی آب به شمار می‌رود."]
+  ]},
+  {meta:["پرو","تمدن اینکا","کوهستان آند"],sections:[
+   ["موقعیت و کشف دوباره","ماچو پیچو در ارتفاعات رشته‌کوه آند در کشور پرو و در نزدیکی دره مقدس قرار دارد. این مجموعه در سده پانزدهم میلادی، در دوره امپراتوری اینکا ساخته شد و در اوایل سده بیستم به جهان خارج معرفی شد؛ هرچند مردم محلی پیش از آن نیز از وجودش آگاه بودند."],
+   ["چرا این مکان ساخته شد؟","درباره کارکرد دقیق ماچو پیچو دیدگاه‌های گوناگونی وجود دارد. بسیاری از پژوهشگران آن را اقامتگاه سلطنتی یا مرکز تشریفاتی و آیینی مرتبط با فرمانروای اینکا می‌دانند. احتمالاً این مکان همزمان کارکردهای سیاسی، مذهبی و اقتصادی داشته است."],
+   ["معماری هماهنگ با طبیعت","سنگ‌چینی‌های دقیق، تراس‌های کشاورزی و سامانه‌های زهکشی نشان می‌دهند سازندگان به شیب تند کوه و بارندگی منطقه توجه داشته‌اند. بسیاری از سنگ‌ها بدون ملات و با اتصالات بسیار دقیق کنار هم قرار گرفته‌اند."],
+   ["اهمیت فرهنگی","ماچو پیچو نمادی از دانش مهندسی و سازمان اجتماعی اینکاهاست. این محوطه در فهرست میراث جهانی یونسکو قرار دارد و حفاظت از آن به دلیل فرسایش طبیعی و فشار بازدیدکنندگان اهمیت زیادی دارد."]
+  ]},
+  {meta:["هند","دوران گورکانی","معماری مغولی"],sections:[
+   ["داستان ساخت","تاج محل در شهر آگرا و در کنار رود یامونا قرار دارد. ساخت آن در سده هفدهم میلادی به فرمان شاه جهان، امپراتور گورکانی، به یاد ممتاز محل آغاز شد. این مجموعه طی چندین سال با مشارکت معماران، استادکاران و هنرمندان گوناگون شکل گرفت."],
+   ["معماری و هنر","ساختمان اصلی از سنگ مرمر سفید ساخته شده و گنبد بزرگ، چهار مناره و ترکیب‌بندی متقارن آن از ویژگی‌های شاخص بناست. خوشنویسی، نقش‌های گیاهی و سنگ‌های رنگیِ کارشده در مرمر، جلوه‌ای ظریف به سطح بنا می‌دهند."],
+   ["بخشی از یک مجموعه بزرگ‌تر","تاج محل تنها یک آرامگاه منفرد نیست؛ باغ چهارباغ، دروازه ورودی، مسجد و بنای هم‌تراز آن، مجموعه‌ای هماهنگ می‌سازند. طراحی باغ و مسیرهای آب با مفاهیم نمادین باغ بهشتی در هنر اسلامی پیوند دارد."],
+   ["جایگاه امروزی","تاج محل از شناخته‌شده‌ترین نمونه‌های معماری گورکانی و میراث جهانی یونسکو است. تغییرات آلودگی هوا، رطوبت و فشار گردشگری از جمله موضوعات مهم در حفاظت از این اثر هستند."]
+  ]},
+  {meta:["چین","دوره‌های گوناگون امپراتوری","سامانه دفاعی"],sections:[
+   ["یک دیوار، نه یک پروژه واحد","دیوار بزرگ چین مجموعه‌ای از دیوارها، خاکریزها، برج‌های دیده‌بانی و استحکامات است که در دوره‌های مختلف ساخته یا بازسازی شدند. بخش‌هایی از آن پیش از یکپارچگی چین وجود داشت و دودمان‌های بعدی آن را گسترش دادند."],
+   ["هدف‌های نظامی و ارتباطی","این استحکامات برای مراقبت از مرزها، کنترل رفت‌وآمد و انتقال پیام میان برج‌های دیده‌بانی به کار می‌رفتند. دیوار در کنار پادگان‌ها، گذرگاه‌ها و مسیرهای ارتباطی بخشی از یک سامانه دفاعی گسترده بود."],
+   ["ساخت در جغرافیای دشوار","مصالح دیوار با توجه به منطقه تفاوت داشت؛ از خاک کوبیده و سنگ تا آجر. مسیر آن از کوهستان‌ها، بیابان‌ها و دشت‌ها می‌گذرد و ساخت و نگهداری آن به نیروی کار و منابع فراوان نیاز داشت."],
+   ["واقعیت و افسانه","دیوار بزرگ نماد مهمی از تاریخ چین است، اما برخلاف یک تصور رایج، از ماه روی زمین با چشم غیرمسلح به‌سادگی دیده نمی‌شود. امروزه بخش‌هایی از آن مرمت و برای بازدید آماده شده‌اند و بخش‌هایی دیگر در معرض فرسایش قرار دارند."]
+  ]},
+  {meta:["کامبوج","امپراتوری خمر","مجموعه معابد"],sections:[
+   ["پایتختی در قلب امپراتوری","آنگکور وات در نزدیکی شهر سیم ریپ کامبوج قرار دارد و در سده دوازدهم میلادی، در دوران پادشاهی سوریاوارمان دوم ساخته شد. این بنا در آغاز معبدی هندو بود و بعدها به یکی از مراکز مهم بودایی تبدیل شد."],
+   ["معماری و نمادپردازی","خندق بزرگ، دیوارهای پیرامونی، گالری‌ها و برج‌های نیلوفری‌شکل، طرحی منظم و نمادین پدید می‌آورند. آرایش بنا با تصور کوه مِرو در کیهان‌شناسی هندو و بودایی ارتباط دارد."],
+   ["نقش آب و شهرسازی","آنگکور بخشی از چشم‌انداز شهری گسترده‌ای بود که مخازن، کانال‌ها و شبکه‌های آبی در آن نقش مهمی داشتند. مدیریت آب به کشاورزی و پایداری جمعیت در منطقه کمک می‌کرد."],
+   ["نقش برجسته‌ها و میراث","دیوارنگاره‌ها و نقش‌برجسته‌های طولانی، صحنه‌هایی از حماسه‌ها، آیین‌ها و دربار خمر را نشان می‌دهند. آنگکور وات امروز نمادی از هویت فرهنگی کامبوج و بخشی از میراث جهانی یونسکو است."]
+  ]}
+ ],
+ en: [
+  {meta:["Egypt","Old Kingdom","UNESCO World Heritage"],sections:[["Origins and date","The Giza pyramid complex stands on the west bank of the Nile, near modern Cairo. Its three principal pyramids are associated with the Fourth Dynasty rulers Khufu, Khafre and Menkaure. The Great Pyramid was built around the 26th century BCE and remained the tallest human-made structure for millennia."],["Purpose and belief","The pyramids served as royal tombs and reflected ancient Egyptian beliefs about the afterlife. The wider funerary landscape included temples, ceremonial causeways and cemeteries."],["Engineering","Their construction required planning, skilled labor, geometry and the movement of enormous stone blocks. Archaeological evidence points to organized teams of workers; many details of the building process remain under study."],["The site today","The pyramids, Great Sphinx and associated remains reveal the political power and technical skill of ancient Egypt. Giza is part of a UNESCO World Heritage property."]]},
+  {meta:["Jordan","Nabataean kingdom","Rock-cut city"],sections:[["A city carved in stone","Petra lies among sandstone cliffs and valleys in southern Jordan. Its best-known monuments were carved directly into rock; the celebrated façade known as the Treasury is one example."],["Trade and the Nabataeans","Petra was a major center of the Nabataean kingdom, connected to trade routes linking Arabia, the Levant, Egypt and the Mediterranean. Goods such as incense and spices moved through these networks."],["Water in an arid landscape","Nabataean engineers built channels, cisterns and systems to collect rainwater, supporting urban life in a dry environment."],["Legacy","As trade routes and political conditions changed, Petra gradually lost prominence. It remains an outstanding example of architecture, commerce and water engineering adapted to a challenging landscape."]]},
+  {meta:["Peru","Inca civilization","Andes Mountains"],sections:[["Location and history","Machu Picchu sits high in the Andes of Peru near the Sacred Valley. Built in the fifteenth century during the Inca Empire, it became widely known internationally in the early twentieth century, although local people already knew the site."],["Why was it built?","Its exact function is debated. Many scholars interpret it as a royal estate or ceremonial center associated with an Inca ruler, with political, religious and economic roles."],["Architecture and landscape","Precise stonework, agricultural terraces and drainage systems show how builders adapted to steep slopes and heavy rainfall. Many stones were fitted closely without mortar."],["Cultural importance","Machu Picchu illustrates Inca engineering and social organization. Its conservation is important in the face of natural erosion and visitor pressure."]]},
+  {meta:["India","Mughal period","Mughal architecture"],sections:[["The story of its construction","The Taj Mahal stands in Agra beside the Yamuna River. Emperor Shah Jahan commissioned it in memory of Mumtaz Mahal in the seventeenth century. Architects and craftspeople worked on the complex over many years."],["Architecture and craft","The main mausoleum is faced with white marble and is known for its large dome, four minarets and symmetry. Calligraphy, floral patterns and inlaid stones enrich its surfaces."],["A larger ensemble","The Taj Mahal forms part of a carefully planned complex that includes the charbagh garden, gateway, mosque and a matching building. The garden layout evokes symbolic ideas of paradise."],["Today","It is a celebrated example of Mughal architecture and a UNESCO World Heritage site. Air pollution, moisture and visitor pressure are ongoing conservation concerns."]]},
+  {meta:["China","Multiple dynasties","Defensive system"],sections:[["Not one single construction project","The Great Wall is a network of walls, ramparts, watchtowers and fortifications built or rebuilt over many periods. Some sections predate the unification of China; later dynasties extended them."],["Military and communication roles","The fortifications helped monitor borders, regulate movement and transmit signals between watchtowers. They formed part of a wider defensive system with passes and garrisons."],["Building across varied terrain","Materials differed by region, including rammed earth, stone and brick. The route crosses mountains, deserts and plains and required substantial labor and resources."],["Myth and reality","The wall is a major symbol of Chinese history, but contrary to a popular myth, it is not easily visible to the unaided eye from the Moon. Some sections are restored while others face erosion."]]},
+  {meta:["Cambodia","Khmer Empire","Temple complex"],sections:[["An imperial center","Angkor Wat near Siem Reap was built in the twelfth century under King Suryavarman II. It began as a Hindu temple and later became an important Buddhist site."],["Architecture and symbolism","Its moat, enclosure walls, galleries and lotus-shaped towers create a carefully ordered design associated with Mount Meru in Hindu and Buddhist cosmology."],["Water and urban life","Angkor belonged to a vast urban landscape where reservoirs and canals supported agriculture and large populations."],["Reliefs and legacy","Extensive bas-reliefs depict epics, rituals and royal life. Angkor Wat remains a powerful symbol of Cambodian cultural identity and is part of a UNESCO World Heritage site."]]}
+ ]
+};
+const modal=document.getElementById("detailModal");
+const modalImage=document.getElementById("modalImage");
+const modalTitle=document.getElementById("modalTitle");
+const modalBody=document.getElementById("modalBody");
+let lastFocused=null;
+function openPlaceDetail(card){
+ const cards=[...document.querySelectorAll("#wonders .card")];
+ const index=cards.indexOf(card);
+ const lang=document.getElementById("language").value;
+ const detail=(placeDetails[lang]||placeDetails.fa)[index]||placeDetails.fa[index];
+ const img=card.querySelector("img");
+ const title=card.querySelector("h3").textContent;
+ lastFocused=document.activeElement;
+ modalImage.src=img.src; modalImage.alt=img.alt;
+ modalTitle.textContent=title;
+ modalBody.innerHTML="";
+ const tags=document.createElement("div"); tags.className="modal-meta";
+ detail.meta.forEach(item=>{const span=document.createElement("span");span.textContent=item;tags.appendChild(span);});
+ modalBody.appendChild(tags);
+ detail.sections.forEach(([heading,paragraph])=>{
+  const h=document.createElement("h4");h.textContent=heading;modalBody.appendChild(h);
+  const p=document.createElement("p");p.textContent=paragraph;modalBody.appendChild(p);
+ });
+ modal.classList.add("open");document.body.style.overflow="hidden";
+ document.getElementById("modalClose").focus();
+}
+document.querySelectorAll("#wonders .card").forEach(card=>{
+ const img=card.querySelector("img");
+ img.setAttribute("tabindex","0");img.setAttribute("role","button");img.setAttribute("aria-label","مطالعهٔ بیشتر دربارهٔ "+card.querySelector("h3").textContent);
+ img.addEventListener("click",()=>openPlaceDetail(card));
+ img.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openPlaceDetail(card);}});
+});
+function closePlaceDetail(){modal.classList.remove("open");document.body.style.overflow="";if(lastFocused)lastFocused.focus();}
+document.getElementById("modalClose").addEventListener("click",closePlaceDetail);
+modal.addEventListener("click",e=>{if(e.target===modal)closePlaceDetail();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&modal.classList.contains("open"))closePlaceDetail();});
+
+const placeSearch=document.getElementById("placeSearch");
+if(placeSearch){placeSearch.addEventListener("input",()=>{const q=placeSearch.value.trim().toLocaleLowerCase();document.querySelectorAll("#wonders .card").forEach(card=>{card.hidden=!card.textContent.toLocaleLowerCase().includes(q);});});}
+
+setLanguage("fa");
+</script>
+</body>
+</html>
